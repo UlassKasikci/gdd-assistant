@@ -1,0 +1,27 @@
+{"q": "Which hero's ultimate freezes the monsters?", "doc": "last-wall.md", "heading": ["Heroes"]}
+{"q": "How many stars do I get if the castle ends the battle at half health?", "doc": "last-wall.md", "heading": ["How it plays"]}
+{"q": "What does the Sporecap enemy do?", "doc": "last-wall.md", "heading": ["Monsters with a trick"]}
+{"q": "Where can I tweak wave size and scaling?", "doc": "last-wall.md", "heading": ["Code map"]}
+{"q": "What does the smart flag change for the test bot?", "doc": "last-wall.md", "heading": ["Build and test"]}
+{"q": "When is endless mode available?", "doc": "last-wall.md", "heading": ["How it plays"]}
+{"q": "How can I send an enemy's bullet back at them?", "doc": "neon-ronin.md", "heading": ["Mechanics"]}
+{"q": "Which key slows down time?", "doc": "neon-ronin.md", "heading": ["Controls"]}
+{"q": "Where do I change jump height and dash distance?", "doc": "neon-ronin.md", "heading": ["Tuning"]}
+{"q": "How do I swap the colored placeholders for real sprites?", "doc": "neon-ronin.md", "heading": ["Adding art"]}
+{"q": "What pixel size should the player sprite be?", "doc": "neon-ronin-assets.md", "heading": ["Sprite keys", "Player"]}
+{"q": "Where does Desktop Legends keep my progress?", "doc": "desktop-legends.md", "heading": ["Save File"]}
+{"q": "Which key opens the inventory in Desktop Legends?", "doc": "desktop-legends.md", "heading": ["Controls"]}
+{"q": "How can friends join my colony over the internet?", "doc": "colony-crew.md", "heading": ["Playing with friends"]}
+{"q": "How strong is gravity on Veyra?", "doc": "colony-crew.md", "heading": ["Graphics and physics"]}
+{"q": "Where can I refill oxygen?", "doc": "colony-crew.md", "heading": ["How to play"]}
+{"q": "Which script runs the creature AI?", "doc": "colony-crew.md", "heading": ["Code map"]}
+{"q": "How often is the host's colony saved?", "doc": "colony-crew.md", "heading": ["Playing with friends"]}
+{"q": "Why are the photoscanned trees missing from the repository?", "doc": "colony-crew.md", "heading": ["Photoscans not in this repository"]}
+{"q": "What happens to oxygen during a spore storm?", "doc": "colony-crew.md", "heading": ["How to play"]}
+{"q": "Haydut kasadaki parayı çalarsa ne yapmalıyım?", "doc": "tozlu-kasaba.md", "heading": ["Western ekonomi"]}
+{"q": "Tren istasyonu kaçıncı seviyede açılıyor?", "doc": "tozlu-kasaba.md", "heading": ["Seviye ve görevler"]}
+{"q": "Prestij yapınca kaç şerif yıldızı kazanırım?", "doc": "tozlu-kasaba.md", "heading": ["Geç oyun"]}
+{"q": "Android için APK nasıl çıkarırım?", "doc": "tozlu-kasaba.md", "heading": ["Mobil"]}
+{"q": "Mantık testlerini nasıl çalıştırırım?", "doc": "tozlu-kasaba.md", "heading": ["Test"]}
+{"q": "Demircide nal nasıl yapılıyor?", "doc": "tozlu-kasaba.md", "heading": ["Western ekonomi"]}
+{"q": "Bloom ve vinyet efektleri nerede ayarlanıyor?", "doc": "tozlu-kasaba.md", "heading": ["Grafik"]}
