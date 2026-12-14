@@ -2,6 +2,8 @@
 
 Ask questions about your game design documents and get short answers with verified sources.
 
+The shape of an answer (illustrative output; the citation comes from the API, see below):
+
 ```
 $ python -m gdd_assistant ask "Which hero freezes monsters?"
 The Monk[1]: his ultimate Stillness freezes monsters.
